@@ -11,4 +11,26 @@ I'm using my first ["swarm"](https://drive.google.com/drive/u/0/folders/1ONdLKI4
 
 You can read these to get a sense for what's on my mind.
 
-I'll add other helpful stuff if needed.
+
+# Why Socrates?
+_Forked from lectures from Dr. Peter Kreeft [Audio Lectures]_(https://www.amazon.com/exec/obidos/ASIN/B00890IVR2/theofficiapet-20)
+
+
+This is an appropriate question. Socrates would be proud.
+
+Nothing evil can befall a good agent. 
+
+Good is the pursuit of a virtuous agent. 
+
+Virtue is acquired through discipline and routine. 
+
+Discipline in judgment.
+
+Judge with **Prudence**, **Justice**, **Fortitude**, **Temperance**
+
+
+
+
+
+
+
